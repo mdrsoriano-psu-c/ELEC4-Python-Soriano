@@ -1,0 +1,1 @@
+Hello! I am Mica Danielle R. Soriano. This is my sample text file for the Python exception handling activity.
