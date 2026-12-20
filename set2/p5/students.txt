@@ -1,0 +1,4 @@
+23101,steven,bsit 1c,90.00
+23102,john gabriel baguio,comENG 2a,99.00
+23103,kim luna,bsit 3c,86.00
+24105,john mark bumenlag,bsit 4c,89.00
