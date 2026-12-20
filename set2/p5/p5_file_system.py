@@ -30,11 +30,9 @@ def save_records(students):
 # Find a student using their ID
 def find_student(students, student_id):
     for student in students:
-        if student[0] == student_id:
+        if student[0].lower() == student_id.lower():
             return student
-
     return None
-
 
 # Display individual student information
 def show_student(student):
